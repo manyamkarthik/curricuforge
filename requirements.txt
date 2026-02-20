@@ -1,3 +1,6 @@
-flask
-openai
-python-dotenv
+streamlit>=1.30.0
+huggingface_hub>=0.20.0
+python-dotenv>=1.0.0
+sentence-transformers>=2.2.0
+pymupdf>=1.23.0
+lancedb>=0.4.0
